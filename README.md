@@ -1,11 +1,11 @@
 # Stock Quote CLI
 
 A simple command-line tool to fetch real-time stock quotes using the Alpha Vantage API.
-
+to use the website click: https://crypto-flow-tracker.vercel.app/
 ## Features
 - Get live stock price, % change, and volume
 - Works with any US stock ticker (AAPL, TSLA, NVDA, etc.)
-live url  https://crypto-flow-tracker.vercel.app/
+
 ## Setup
 
 1. Clone the repo
